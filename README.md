@@ -60,7 +60,7 @@ It contains:
 - A welcome section introducing the dashboard.
 - An About section explaining the project's purpose and scope.
 
-"C:\Users\Steven\OneDrive\Desktop\Retail-Business-Intelligence\screenshots\Home.png"
+<img width="1248" height="700" alt="image" src="https://github.com/user-attachments/assets/c3a89177-02f7-40e5-b340-ef171c4b3e70" />
 
 ### Page 2: Overview
 
